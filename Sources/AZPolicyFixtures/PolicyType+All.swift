@@ -21,7 +21,11 @@ extension AZFixtures.PolicyType {
         )!,
         description: "This policy will reject pushes to a repository for files that contain credentials or secrets.",
         _links: [
-            "self": AZReferenceLink(href: URL(string: "https://dev.azure.com/\(AZFixtures.Core.organization.description)/\(AZFixtures.Core.projectId.description)/_apis/policy/types/ec003f37-8db0-4e10-992a-a2895045752c")!),
+            "self": AZReferenceLink(
+                href: URL(
+                    string: "https://dev.azure.com/\(AZFixtures.Core.organization.description)/\(AZFixtures.Core.projectId.description)/_apis/policy/types/ec003f37-8db0-4e10-992a-a2895045752c"
+                )!
+            ),
         ]
     )
     public static let gitCommitHardLimitsPushPolicy = AZPolicyType(
@@ -32,7 +36,11 @@ extension AZFixtures.PolicyType {
         )!,
         description: "Push policy that performs validation of commits and enforces certain hard limits for the number of entries in a commit and file and directory path length",
         _links: [
-            "self": AZReferenceLink(href: URL(string: "https://dev.azure.com/\(AZFixtures.Core.organization.description)/\(AZFixtures.Core.projectId.description)/_apis/policy/types/90231074-b810-4521-ac14-ca5aa6781f42")!),
+            "self": AZReferenceLink(
+                href: URL(
+                    string: "https://dev.azure.com/\(AZFixtures.Core.organization.description)/\(AZFixtures.Core.projectId.description)/_apis/policy/types/90231074-b810-4521-ac14-ca5aa6781f42"
+                )!
+            ),
         ]
     )
     public static let pathLengthRestriction = AZPolicyType(
@@ -43,7 +51,11 @@ extension AZFixtures.PolicyType {
         )!,
         description: "This policy will reject pushes to a repository for paths which exceed the specified length.",
         _links: [
-            "self": AZReferenceLink(href: URL(string: "https://dev.azure.com/\(AZFixtures.Core.organization.description)/\(AZFixtures.Core.projectId.description)/_apis/policy/types/001a79cf-fda1-4c4e-9e7c-bac40ee5ead8")!),
+            "self": AZReferenceLink(
+                href: URL(
+                    string: "https://dev.azure.com/\(AZFixtures.Core.organization.description)/\(AZFixtures.Core.projectId.description)/_apis/policy/types/001a79cf-fda1-4c4e-9e7c-bac40ee5ead8"
+                )!
+            ),
         ]
     )
     public static let reservedNamesRestriction = AZPolicyType(
@@ -54,7 +66,11 @@ extension AZFixtures.PolicyType {
         )!,
         description: "This policy will reject pushes to a repository for names which aren't valid on all supported client OSes.",
         _links: [
-            "self": AZReferenceLink(href: URL(string: "https://dev.azure.com/\(AZFixtures.Core.organization.description)/\(AZFixtures.Core.projectId.description)/_apis/policy/types/db2b9b4c-180d-4529-9701-01541d19f36b")!),
+            "self": AZReferenceLink(
+                href: URL(
+                    string: "https://dev.azure.com/\(AZFixtures.Core.organization.description)/\(AZFixtures.Core.projectId.description)/_apis/policy/types/db2b9b4c-180d-4529-9701-01541d19f36b"
+                )!
+            ),
         ]
     )
     public static let requireAMergeStrategy = AZPolicyType(
@@ -65,7 +81,11 @@ extension AZFixtures.PolicyType {
         )!,
         description: "This policy ensures that pull requests use a consistent merge strategy.",
         _links: [
-            "self": AZReferenceLink(href: URL(string: "https://dev.azure.com/\(AZFixtures.Core.organization.description)/\(AZFixtures.Core.projectId.description)/_apis/policy/types/fa4e907d-c16b-4a4c-9dfa-4916e5d171ab")!),
+            "self": AZReferenceLink(
+                href: URL(
+                    string: "https://dev.azure.com/\(AZFixtures.Core.organization.description)/\(AZFixtures.Core.projectId.description)/_apis/policy/types/fa4e907d-c16b-4a4c-9dfa-4916e5d171ab"
+                )!
+            ),
         ]
     )
     public static let commentRequirements = AZPolicyType(
@@ -76,7 +96,11 @@ extension AZFixtures.PolicyType {
         )!,
         description: "Check if the pull request has any active comments",
         _links: [
-            "self": AZReferenceLink(href: URL(string: "https://dev.azure.com/\(AZFixtures.Core.organization.description)/\(AZFixtures.Core.projectId.description)/_apis/policy/types/c6a1889d-b943-4856-b76f-9e46bb6b0df2")!),
+            "self": AZReferenceLink(
+                href: URL(
+                    string: "https://dev.azure.com/\(AZFixtures.Core.organization.description)/\(AZFixtures.Core.projectId.description)/_apis/policy/types/c6a1889d-b943-4856-b76f-9e46bb6b0df2"
+                )!
+            ),
         ]
     )
     public static let status = AZPolicyType(
@@ -87,7 +111,11 @@ extension AZFixtures.PolicyType {
         )!,
         description: "This policy will require a successfull status to be posted before updating protected refs.",
         _links: [
-            "self": AZReferenceLink(href: URL(string: "https://dev.azure.com/\(AZFixtures.Core.organization.description)/\(AZFixtures.Core.projectId.description)/_apis/policy/types/cbdc66da-9728-4af8-aada-9a5a32e4a226")!),
+            "self": AZReferenceLink(
+                href: URL(
+                    string: "https://dev.azure.com/\(AZFixtures.Core.organization.description)/\(AZFixtures.Core.projectId.description)/_apis/policy/types/cbdc66da-9728-4af8-aada-9a5a32e4a226"
+                )!
+            ),
         ]
     )
     public static let gitRepositorySettings = AZPolicyType(
@@ -98,7 +126,11 @@ extension AZFixtures.PolicyType {
         )!,
         description: "Git repository settings",
         _links: [
-            "self": AZReferenceLink(href: URL(string: "https://dev.azure.com/\(AZFixtures.Core.organization.description)/\(AZFixtures.Core.projectId.description)/_apis/policy/types/7ed39669-655c-494e-b4a0-a08b4da0fcce")!),
+            "self": AZReferenceLink(
+                href: URL(
+                    string: "https://dev.azure.com/\(AZFixtures.Core.organization.description)/\(AZFixtures.Core.projectId.description)/_apis/policy/types/7ed39669-655c-494e-b4a0-a08b4da0fcce"
+                )!
+            ),
         ]
     )
     public static let build = AZPolicyType(
@@ -109,7 +141,11 @@ extension AZFixtures.PolicyType {
         )!,
         description: "This policy will require a successful build has been performed before updating protected refs.",
         _links: [
-            "self": AZReferenceLink(href: URL(string: "https://dev.azure.com/\(AZFixtures.Core.organization.description)/\(AZFixtures.Core.projectId.description)/_apis/policy/types/0609b952-1397-4640-95ec-e00a01b2c241")!),
+            "self": AZReferenceLink(
+                href: URL(
+                    string: "https://dev.azure.com/\(AZFixtures.Core.organization.description)/\(AZFixtures.Core.projectId.description)/_apis/policy/types/0609b952-1397-4640-95ec-e00a01b2c241"
+                )!
+            ),
         ]
     )
     public static let fileSizeRestriction = AZPolicyType(
@@ -120,7 +156,11 @@ extension AZFixtures.PolicyType {
         )!,
         description: "This policy will reject pushes to a repository for files which exceed the specified size.",
         _links: [
-            "self": AZReferenceLink(href: URL(string: "https://dev.azure.com/\(AZFixtures.Core.organization.description)/\(AZFixtures.Core.projectId.description)/_apis/policy/types/2e26e725-8201-4edd-8bf5-978563c34a80")!),
+            "self": AZReferenceLink(
+                href: URL(
+                    string: "https://dev.azure.com/\(AZFixtures.Core.organization.description)/\(AZFixtures.Core.projectId.description)/_apis/policy/types/2e26e725-8201-4edd-8bf5-978563c34a80"
+                )!
+            ),
         ]
     )
     public static let fileNameRestriction = AZPolicyType(
@@ -131,7 +171,11 @@ extension AZFixtures.PolicyType {
         )!,
         description: "This policy will reject pushes to a repository which add file paths that match the specified patterns.",
         _links: [
-            "self": AZReferenceLink(href: URL(string: "https://dev.azure.com/\(AZFixtures.Core.organization.description)/\(AZFixtures.Core.projectId.description)/_apis/policy/types/51c78909-e838-41a2-9496-c647091e3c61")!),
+            "self": AZReferenceLink(
+                href: URL(
+                    string: "https://dev.azure.com/\(AZFixtures.Core.organization.description)/\(AZFixtures.Core.projectId.description)/_apis/policy/types/51c78909-e838-41a2-9496-c647091e3c61"
+                )!
+            ),
         ]
     )
     public static let commitAuthorEmailValidation = AZPolicyType(
@@ -142,7 +186,11 @@ extension AZFixtures.PolicyType {
         )!,
         description: "This policy will block pushes from including commits where the author email does not match the specified patterns.",
         _links: [
-            "self": AZReferenceLink(href: URL(string: "https://dev.azure.com/\(AZFixtures.Core.organization.description)/\(AZFixtures.Core.projectId.description)/_apis/policy/types/77ed4bd3-b063-4689-934a-175e4d0a78d7")!),
+            "self": AZReferenceLink(
+                href: URL(
+                    string: "https://dev.azure.com/\(AZFixtures.Core.organization.description)/\(AZFixtures.Core.projectId.description)/_apis/policy/types/77ed4bd3-b063-4689-934a-175e4d0a78d7"
+                )!
+            ),
         ]
     )
     public static let requiredReviewers = AZPolicyType(
@@ -153,7 +201,11 @@ extension AZFixtures.PolicyType {
         )!,
         description: "This policy will ensure that required reviewers are added for modified files matching specified patterns.",
         _links: [
-            "self": AZReferenceLink(href: URL(string: "https://dev.azure.com/\(AZFixtures.Core.organization.description)/\(AZFixtures.Core.projectId.description)/_apis/policy/types/fd2167ab-b0be-447a-8ec8-39368250530e")!),
+            "self": AZReferenceLink(
+                href: URL(
+                    string: "https://dev.azure.com/\(AZFixtures.Core.organization.description)/\(AZFixtures.Core.projectId.description)/_apis/policy/types/fd2167ab-b0be-447a-8ec8-39368250530e"
+                )!
+            ),
         ]
     )
     public static let minimumNumberOfReviewers = AZPolicyType(
@@ -164,7 +216,11 @@ extension AZFixtures.PolicyType {
         )!,
         description: "This policy will ensure that a minimum number of reviewers have approved a pull request before completion.",
         _links: [
-            "self": AZReferenceLink(href: URL(string: "https://dev.azure.com/\(AZFixtures.Core.organization.description)/\(AZFixtures.Core.projectId.description)/_apis/policy/types/fa4e907d-c16b-4a4c-9dfa-4906e5d171dd")!),
+            "self": AZReferenceLink(
+                href: URL(
+                    string: "https://dev.azure.com/\(AZFixtures.Core.organization.description)/\(AZFixtures.Core.projectId.description)/_apis/policy/types/fa4e907d-c16b-4a4c-9dfa-4906e5d171dd"
+                )!
+            ),
         ]
     )
     public static let workItemLinking = AZPolicyType(
@@ -175,7 +231,11 @@ extension AZFixtures.PolicyType {
         )!,
         description: "This policy encourages developers to link commits to work items.",
         _links: [
-            "self": AZReferenceLink(href: URL(string: "https://dev.azure.com/\(AZFixtures.Core.organization.description)/\(AZFixtures.Core.projectId.description)/_apis/policy/types/40e92b44-2fe1-4dd6-b3d8-74a9c21d0c6e")!),
+            "self": AZReferenceLink(
+                href: URL(
+                    string: "https://dev.azure.com/\(AZFixtures.Core.organization.description)/\(AZFixtures.Core.projectId.description)/_apis/policy/types/40e92b44-2fe1-4dd6-b3d8-74a9c21d0c6e"
+                )!
+            ),
         ]
     )
     public static let gitRepositorySettingsPolicyName = AZPolicyType(
@@ -186,7 +246,11 @@ extension AZFixtures.PolicyType {
         )!,
         description: "GitRepositorySettingsPolicyName",
         _links: [
-            "self": AZReferenceLink(href: URL(string: "https://dev.azure.com/\(AZFixtures.Core.organization.description)/\(AZFixtures.Core.projectId.description)/_apis/policy/types/0517f88d-4ec5-4343-9d26-9930ebd53069")!),
+            "self": AZReferenceLink(
+                href: URL(
+                    string: "https://dev.azure.com/\(AZFixtures.Core.organization.description)/\(AZFixtures.Core.projectId.description)/_apis/policy/types/0517f88d-4ec5-4343-9d26-9930ebd53069"
+                )!
+            ),
         ]
     )
 }

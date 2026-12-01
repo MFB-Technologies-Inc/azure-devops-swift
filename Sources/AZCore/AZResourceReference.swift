@@ -8,7 +8,7 @@
 
 import Foundation
 
-public struct AZResourceReference<R>: Identifiable where R: Identifiable {
+public struct AZResourceReference<R: Identifiable>: Identifiable {
     public let id: R.ID
 
     @inlinable

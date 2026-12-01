@@ -14,5 +14,7 @@ public enum AZQueryOrder: String, Hashable, Encodable, CustomStringConvertible, 
     case none = "None"
 
     @inlinable
-    public var description: String { rawValue }
+    public var description: String {
+        rawValue
+    }
 }
