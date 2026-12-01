@@ -9,7 +9,7 @@
 import Foundation
 import Tagged
 
-public struct AZUpdateRequest<T>: AZVersionedRequest, AZPutRequest where T: Encodable {
+public struct AZUpdateRequest<T: Encodable>: AZVersionedRequest, AZPutRequest {
     public let apiVersion: AZApiVersion
     public let body: T
 

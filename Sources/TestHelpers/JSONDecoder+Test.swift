@@ -9,8 +9,5 @@
 import Foundation
 
 extension JSONDecoder {
-    public static let test: JSONDecoder = {
-        let decoder = JSONDecoder()
-        return decoder
-    }()
+    public static let test: JSONDecoder = .init()
 }

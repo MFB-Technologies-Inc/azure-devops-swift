@@ -25,8 +25,16 @@ extension AZFixtures.Pipelines {
                     string: "https://dev.azure.com/\(AZFixtures.Core.organizationName.description)/\(AZFixtures.Core.projectId.description)/_apis/pipelines/67?revision=4"
                 )!,
                 _links: [
-                    "self": AZReferenceLink(href: URL(string: "https://dev.azure.com/\(AZFixtures.Core.organizationName.description)/\(AZFixtures.Core.projectId.description)/_apis/pipelines/67?revision=4")!),
-                    "web": AZReferenceLink(href: URL(string: "https://dev.azure.com/\(AZFixtures.Core.organizationName.description)/\(AZFixtures.Core.projectId.description)/_build/definition?definitionId=67")!),
+                    "self": AZReferenceLink(
+                        href: URL(
+                            string: "https://dev.azure.com/\(AZFixtures.Core.organizationName.description)/\(AZFixtures.Core.projectId.description)/_apis/pipelines/67?revision=4"
+                        )!
+                    ),
+                    "web": AZReferenceLink(
+                        href: URL(
+                            string: "https://dev.azure.com/\(AZFixtures.Core.organizationName.description)/\(AZFixtures.Core.projectId.description)/_build/definition?definitionId=67"
+                        )!
+                    ),
                 ]
             ),
             AZPipelineListElement(
@@ -38,8 +46,16 @@ extension AZFixtures.Pipelines {
                     string: "https://dev.azure.com/\(AZFixtures.Core.organizationName.description)/\(AZFixtures.Core.projectId.description)/_apis/pipelines/218?revision=2"
                 )!,
                 _links: [
-                    "self": AZReferenceLink(href: URL(string: "https://dev.azure.com/\(AZFixtures.Core.organizationName.description)/\(AZFixtures.Core.projectId.description)/_apis/pipelines/218?revision=2")!),
-                    "web": AZReferenceLink(href: URL(string: "https://dev.azure.com/\(AZFixtures.Core.organizationName.description)/\(AZFixtures.Core.projectId.description)/_build/definition?definitionId=218")!),
+                    "self": AZReferenceLink(
+                        href: URL(
+                            string: "https://dev.azure.com/\(AZFixtures.Core.organizationName.description)/\(AZFixtures.Core.projectId.description)/_apis/pipelines/218?revision=2"
+                        )!
+                    ),
+                    "web": AZReferenceLink(
+                        href: URL(
+                            string: "https://dev.azure.com/\(AZFixtures.Core.organizationName.description)/\(AZFixtures.Core.projectId.description)/_build/definition?definitionId=218"
+                        )!
+                    ),
                 ]
             ),
         ]

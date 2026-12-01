@@ -124,7 +124,10 @@ extension AZPolicyRoute.ConfigurationsRoute {
 
     public struct UpdateRequest: Hashable, Sendable, AZVersionedRequest_7_0, AZPutRequest {
         @inlinable
-        public var configurationId: AZPolicyConfiguration.ID { body.id }
+        public var configurationId: AZPolicyConfiguration.ID {
+            body.id
+        }
+
         public let body: AZPolicyConfiguration
 
         @inlinable

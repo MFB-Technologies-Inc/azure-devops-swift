@@ -12,5 +12,7 @@ public protocol AZPostRequest: AZRequest {}
 
 extension AZPostRequest {
     @inlinable
-    public var method: HTTPRequest.Method { .post }
+    public var method: HTTPRequest.Method {
+        .post
+    }
 }
